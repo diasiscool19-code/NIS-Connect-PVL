@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="blue">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NIS CONNECT — NIS Pavlodar community">
+    <meta name="theme-color" content="#080e1c">
+    <title>NIS CONNECT</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<audio id="mambo-sound" src="mambo.mp3" preload="auto"></audio>
+<header>
+    <a href="#home" class="logo-container">
+        <img
+            src="logo-blue.webp"
+            data-blue="logo-blue.webp"
+            data-green="logo-green.webp"
+            data-coffee="logo-coffee.webp"
+            alt="NIS CONNECT"
+            class="logo"
+            id="site-logo"
+        >
+    </a>
+
+    <nav>
+        <a href="#home" data-i18n="navHome">Главная</a>
+        <a href="#news" data-i18n="navNews">Новости</a>
+        <a href="#events" data-i18n="navEvents">События</a>
+        <a href="#clubs" data-i18n="navClubs">Кружки</a>
+    </nav>
+
+    <div class="header-controls">
+        <div class="language-switcher">
+            <button class="language-button active" data-lang="ru">RU</button>
+            <button class="language-button" data-lang="kk">KZ</button>
+            <button class="language-button" data-lang="en">EN</button>
+        </div>
+
+        <div class="theme-switcher">
+            <button class="theme-button active" data-theme="blue"
+                title="Dark Blue" aria-label="Dark Blue">
+                <span class="theme-dot theme-dot-blue"></span>
+            </button>
+            <button class="theme-button" data-theme="green"
+                title="Dark Green" aria-label="Dark Green">
+                <span class="theme-dot theme-dot-green"></span>
+            </button>
+            <button class="theme-button" data-theme="coffee"
+                title="Coffee and White" aria-label="Coffee and White">
+                <span class="theme-dot theme-dot-coffee"></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- HOME -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="subtitle" data-i18n="heroSubtitle">
+                NIS PAVLODAR COMMUNITY
+            </span>
+
+            <h1>NIS, All in One Place.</h1>
+
+            <p>News. Events. Clubs. Everything happening at NIS.</p>
+
+            <p data-i18n="heroText">
+                Пространство для учеников, идей, событий и новых возможностей.
+            </p>
+
+            <div class="hero-buttons">
+                <button class="primary-button" data-scroll="events"
+                    data-i18n="exploreEvents">
+                    Смотреть события
+                </button>
+                <button class="secondary-button" data-scroll="clubs"
+                    data-i18n="discoverClubs">
+                    Наши кружки
+                </button>
+            </div>
+        </div>
+
+        <div class="hero-decoration" id="mambo-button"
+     role="button" tabindex="0" aria-label="Play Mambo sound">
+            <div class="circle circle-one"></div>
+            <div class="circle circle-two"></div>
+            <div class="circle circle-three"></div>
+            <div class="decoration-text">
+                CONNECT<br>CREATE<br>INSPIRE
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWS -->
+    <section class="content-section news-section" id="news">
+        <span class="section-label" data-i18n="newsLabel">НОВОСТИ</span>
+        <h2 data-i18n="newsTitle">Всегда оставайся в курсе</h2>
+        <p class="section-description" data-i18n="newsDescription">
+            Самые важные новости и обновления школьного сообщества.
+        </p>
+
+        <div class="cards">
+            <article class="card">
+                <span class="card-tag" data-i18n="schoolTag">ШКОЛА</span>
+                <h3 data-i18n="newsTitle1">Новости школы</h3>
+                <p data-i18n="newsText1">
+                    Здесь будут появляться важные новости и объявления школы.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="card-tag" data-i18n="schoolTag">ШКОЛА</span>
+                <h3 data-i18n="newsTitle2">Жизнь учеников</h3>
+                <p data-i18n="newsText2">
+                    Узнавай о достижениях, проектах и интересных событиях учеников.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="card-tag" data-i18n="schoolTag">ШКОЛА</span>
+                <h3 data-i18n="newsTitle3">Объявления</h3>
+                <p data-i18n="newsText3">
+                    Не пропускай важную информацию и предстоящие мероприятия.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section class="content-section" id="events">
+        <span class="section-label" data-i18n="eventsLabel">СОБЫТИЯ</span>
+        <h2 data-i18n="eventsTitle">Что происходит в NIS?</h2>
+        <p class="section-description" data-i18n="eventsDescription">
+            Следи за мероприятиями и участвуй в школьной жизни.
+        </p>
+
+        <div class="cards">
+            <article class="card">
+                <span class="card-tag" data-i18n="eventTag">МЕРОПРИЯТИЕ</span>
+                <h3 data-i18n="eventTitle1">Школьные мероприятия</h3>
+                <p data-i18n="eventText1">
+                    Интересные события, которые объединяют наше сообщество.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="card-tag" data-i18n="eventTag">МЕРОПРИЯТИЕ</span>
+                <h3 data-i18n="eventTitle2">Конкурсы и соревнования</h3>
+                <p data-i18n="eventText2">
+                    Проверяй свои навыки, соревнуйся и открывай новые возможности.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="card-tag" data-i18n="eventTag">МЕРОПРИЯТИЕ</span>
+                <h3 data-i18n="eventTitle3">Встречи и проекты</h3>
+                <p data-i18n="eventText3">
+                    Знакомься с людьми и участвуй в совместных проектах.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- CLUB DIRECTORY -->
+    <section class="clubs-page" id="clubs">
+        <div class="clubs-heading">
+            <span class="section-label" data-i18n="clubsLabel">
+                КАТАЛОГ КРУЖКОВ
+            </span>
+
+            <h2 data-i18n="clubsTitle">Найди своё направление</h2>
+
+            <p class="section-description" data-i18n="clubsDescription">
+                Исследуй кружки NIS Pavlodar и выбери то, что тебе интересно.
+            </p>
+
+            <div class="club-total">
+                <span class="total-number">36</span>
+                <span data-i18n="clubsTotal">кружков в нашей школе</span>
+            </div>
+        </div>
+
+        <div class="club-categories">
+
+            <!-- ART -->
+            <details class="club-category">
+                <summary>
+                    <span class="category-icon">
+                        <img src="icon-art-black.png" alt="">
+                    </span>
+                    <span class="category-info">
+                        <strong data-i18n="categoryArt">Искусство и творчество</strong>
+                        <small data-i18n="categoryArtDesc">Музыка, театр, дизайн и творчество</small>
+                    </span>
+                    <span class="category-count">09</span>
+                    <span class="category-arrow">＋</span>
+                </summary>
+
+                <div class="club-list">
+                    <div class="club-item" data-i18n="club01">«Асыл мұра» домбыра</div>
+                    <div class="club-item" data-i18n="club02">Театр «Шабыт»</div>
+                    <div class="club-item" data-i18n="club03">Вокал</div>
+                    <div class="club-item" data-i18n="club04">Алтын оймақ</div>
+                    <div class="club-item" data-i18n="club05">Азбука звукозаписи</div>
+                    <div class="club-item" data-i18n="club06">Хореография</div>
+                    <div class="club-item" data-i18n="club07">Terracotta</div>
+                    <div class="club-item" data-i18n="club08">ARTLine</div>
+                    <div class="club-item" data-i18n="club09">Творческое письмо</div>
+                </div>
+            </details>
+
+            <!-- SPORT -->
+            <details class="club-category">
+                <summary>
+                    <span class="category-icon">
+                        <img src="icon-sport-black.png" alt="">
+                    </span>
+                    <span class="category-info">
+                        <strong data-i18n="categorySport">Спорт</strong>
+                        <small data-i18n="categorySportDesc">Командные игры и физическая активность</small>
+                    </span>
+                    <span class="category-count">08</span>
+                    <span class="category-arrow">＋</span>
+                </summary>
+
+                <div class="club-list">
+                    <div class="club-item" data-i18n="club10">Футбол (юноши)</div>
+                    <div class="club-item" data-i18n="club11">Футзал (юноши)</div>
+                    <div class="club-item" data-i18n="club12">Волейбол (юноши)</div>
+                    <div class="club-item" data-i18n="club13">Баскетбол (юноши)</div>
+                    <div class="club-item" data-i18n="club14">Баскетбол (девушки)</div>
+                    <div class="club-item" data-i18n="club15">«Мерген» — клуб стрельбы</div>
+                    <div class="club-item" data-i18n="club16">Волейбол (девушки)</div>
+                    <div class="club-item" data-i18n="club17">Настольный теннис (юноши и девушки)</div>
+                </div>
+            </details>
+
+            <!-- INTELLECT -->
+            <details class="club-category">
+                <summary>
+                    <span class="category-icon">
+                        <img src="icon-mind-black.png" alt="">
+                    </span>
+                    <span class="category-info">
+                        <strong data-i18n="categoryMind">Интеллект и образование</strong>
+                        <small data-i18n="categoryMindDesc">Логика, математика и интеллектуальные игры</small>
+                    </span>
+                    <span class="category-count">08</span>
+                    <span class="category-arrow">＋</span>
+                </summary>
+
+                <div class="club-list">
+                    <div class="club-item" data-i18n="club18">Шахматы</div>
+                    <div class="club-item" data-i18n="club19">Тоғызқұмалақ</div>
+                    <div class="club-item" data-i18n="club20">Логика</div>
+                    <div class="club-item" data-i18n="club21">Математическая грамотность</div>
+                    <div class="club-item" data-i18n="club22">MathLab</div>
+                    <div class="club-item" data-i18n="club23">Математика без границ</div>
+                    <div class="club-item" data-i18n="club24">Экзаменационный навигатор</div>
+                    <div class="club-item" data-i18n="club25">ТРИЗ</div>
+                </div>
+            </details>
+
+            <!-- TECHNOLOGY -->
+            <details class="club-category">
+                <summary>
+                    <span class="category-icon">
+                        <img src="icon-tech-black.png" alt="">
+                    </span>
+                    <span class="category-info">
+                        <strong data-i18n="categoryTech">Технологии и наука</strong>
+                        <small data-i18n="categoryTechDesc">Программирование, инженерия и исследования</small>
+                    </span>
+                    <span class="category-count">04</span>
+                    <span class="category-arrow">＋</span>
+                </summary>
+
+                <div class="club-list">
+                    <div class="club-item" data-i18n="club26">Ракетостроение</div>
+                    <div class="club-item" data-i18n="club27">Основы языка Python</div>
+                    <div class="club-item" data-i18n="club28">Робототехника</div>
+                    <div class="club-item" data-i18n="club29">Cell Explorers: изучение мира клеток</div>
+                </div>
+            </details>
+
+            <!-- COMMUNITY -->
+            <details class="club-category">
+                <summary>
+                    <span class="category-icon">
+                        <img src="icon-community-black.png" alt="">
+                    </span>
+                    <span class="category-info">
+                        <strong data-i18n="categoryCommunity">Общество и коммуникации</strong>
+                        <small data-i18n="categoryCommunityDesc">Дебаты, международные проекты и общение</small>
+                    </span>
+                    <span class="category-count">07</span>
+                    <span class="category-arrow">＋</span>
+                </summary>
+
+                <div class="club-list">
+                    <div class="club-item" data-i18n="club30">Model UN</div>
+                    <div class="club-item" data-i18n="club31">UNESCO</div>
+                    <div class="club-item" data-i18n="club32">Дебатный клуб</div>
+                    <div class="club-item" data-i18n="club33">Парасат — дискуссионный клуб</div>
+                    <div class="club-item" data-i18n="club34">NIS Talks</div>
+                    <div class="club-item" data-i18n="club35">Клуб «Забота»</div>
+                    <div class="club-item" data-i18n="club36">Википедия</div>
+                </div>
+            </details>
+
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 NIS CONNECT</p>
+    <p data-i18n="footerText">Создано для сообщества NIS Pavlodar</p>
+</footer>
+
+</body>
+</html>
